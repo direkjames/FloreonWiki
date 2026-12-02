@@ -14,6 +14,8 @@ Floreon has a few extra things to try. Pick one to see how it works.
 - [Trowel](trowel.md)
 - [Battle Tower](battle-tower.md)
 - [Global Trading System (GTS)](gts.md)
+- [Pokémon Daycare](daycare.md)
+- [Training Grounds](training-grounds.md)
 :::
 
 ## Battle gimmicks
